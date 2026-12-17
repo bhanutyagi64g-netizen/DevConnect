@@ -1,0 +1,64 @@
+.register-page {
+  min-height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f8fafc;
+  padding: 30px 0;
+}
+
+.register-container {
+  width: 350px;
+  padding: 30px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  text-align: center;
+}
+
+.register-container h1 {
+  color: #2563eb;
+  margin-bottom: 10px;
+}
+
+.register-container p {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.register-container input,
+.register-container textarea {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  font-family: inherit;
+}
+
+.register-container textarea {
+  height: 90px;
+  resize: vertical;
+}
+
+.register-container input:focus,
+.register-container textarea:focus {
+  border-color: #2563eb;
+}
+
+.register-container button {
+  width: 100%;
+  padding: 11px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.register-container button:hover {
+  background-color: #1d4ed8;
+}

@@ -1,0 +1,88 @@
+.profile-page {
+  min-height: 85vh;
+  padding: 40px 20px;
+  background-color: #f8fafc;
+  text-align: center;
+}
+
+.profile-page > h1 {
+  color: #2563eb;
+  margin-bottom: 30px;
+}
+
+.profile-container {
+  max-width: 550px;
+  margin: auto;
+  padding: 30px;
+  background-color: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  text-align: left;
+}
+
+.profile-details h2 {
+  color: #2563eb;
+  margin-top: 0;
+}
+
+.profile-details p {
+  color: #475569;
+  line-height: 1.6;
+}
+
+.profile-details h3 {
+  color: #333;
+}
+
+.profile-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.profile-skills span {
+  background-color: #eff6ff;
+  color: #2563eb;
+  padding: 7px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.profile-container input,
+.profile-container textarea {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 15px;
+  box-sizing: border-box;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  font-family: inherit;
+}
+
+.profile-container textarea {
+  height: 90px;
+  resize: vertical;
+}
+
+.profile-container input:focus,
+.profile-container textarea:focus {
+  border-color: #2563eb;
+}
+
+.profile-container button {
+  padding: 10px 18px;
+  margin-right: 10px;
+  margin-top: 10px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.profile-container button:hover {
+  background-color: #1d4ed8;
+}

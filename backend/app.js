@@ -1,4 +1,5 @@
 require("dotenv").config();
+const cors = require("cors");
 
 const express = require("express");
 const session = require("express-session");
@@ -10,6 +11,10 @@ const userRouter = require("./routes/userRoutes");
 const postRoutes = require("./routes/postRoutes");
 
 const app = express();
+app.use(cors({
+  origin: "http://localhost:3000",
+  credentials: true
+}));
 
 const PORT = process.env.PORT || 5000;
 
